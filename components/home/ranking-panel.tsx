@@ -122,7 +122,7 @@ export function RankingPanel() {
             href="/ranking"
             className="flex min-h-[52px] items-center justify-center font-display text-[15px] font-extrabold uppercase tracking-wide text-liciba-ink no-underline hover:bg-liciba-ink hover:text-white"
           >
-            Ranking completo {cat(catId).nombre} →
+            Ranking completo {cat(catId)?.nombre ?? "general"} →
           </Link>
         </div>
       </div>
